@@ -6,7 +6,7 @@
 2. 双击“启动镜迹.pyw”。如果系统询问打开方式，选择 Python 的 pythonw.exe。也可双击“双击启动.vbs”通过系统路径查找 Python。
 3. 窗口标题为“镜迹 | 数字取证与文件恢复”。日常使用无需打开终端，也无需安装 pip 包。
 
-运行环境为 Windows 10/11、Python 3.10 或更新版本（包含 Tcl/Tk）。已在 Python 3.12.3、Tk 8.6 下测试。没有 Python 时可从 https://www.python.org/downloads/windows/ 安装，勾选 Tcl/Tk、Python Launcher 和 Add Python to PATH。此包为源码版，不包含 Python 解释器。
+运行环境为 Windows 10/11、Python 3.10 或更新版本（包含 Tcl/Tk）。已在 Python 3.12.3、Tk 8.6 下测试。
 
 ## 第一次使用：恢复一张乱序图片
 
@@ -44,5 +44,3 @@
 | gap_carver.py | PNG 解析、候选枚举、双片段重组和演示 |
 | check.py | 18 组雕刻测试、命令行检查及性能测试 |
 | test_desktop.py | 自动点击界面按钮，校验恢复文件、预览和性能表 |
-
-仅用于授权的教学镜像及稳定副本。程序以只读方式访问输入文件，不能替代硬件写保护或完整的证据保管流程。
